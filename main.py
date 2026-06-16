@@ -10,6 +10,7 @@ else:
     IMAGE_FIT_CONTAIN = "contain"
 
 PROFILE_NAME = "Simon N Max"
+PROFILE_USERNAME = "225009145_MAX"
 PROFILE_ROLE = "Metallurgy Student"
 PROFILE_EMAIL = "simonaishe@gmail.com"
 PROFILE_IMAGE = "Profile_pic.jpg"
@@ -1059,7 +1060,7 @@ def main(page: ft.Page):
             card(
                 ft.Column(
                     [
-                        ft.Text("Demo Video", size=26, weight=ft.FontWeight.W_800, color=INK),
+                        ft.Text(f"Demo Video - {PROFILE_USERNAME}", size=26, weight=ft.FontWeight.W_800, color=INK),
                         ft.Container(
                             height=620,
                             border_radius=8,
@@ -1073,8 +1074,8 @@ def main(page: ft.Page):
                             alignment=ft.Alignment(0, 0),
                             clip_behavior=ft.ClipBehavior.ANTI_ALIAS,
                             content=fv.Video(
-                                playlist=[fv.VideoMedia("demo.vid.mp4")],
-                                title="Demo Video",
+                                playlist=[fv.VideoMedia("demo.vid.MOV")],
+                                title=f"{PROFILE_USERNAME} Demo Video",
                                 fit=ft.BoxFit.CONTAIN if hasattr(ft, "BoxFit") else "contain",
                                 fill_color=BG,
                                 autoplay=False,
